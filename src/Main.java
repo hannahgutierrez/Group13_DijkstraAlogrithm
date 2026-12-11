@@ -38,9 +38,9 @@ public class Main {
     static void menu() {
         System.out.println();
         System.out.println("MENU");
-        System.out.println("1\tToy example");
-        System.out.println("2\tTour of Nueva Vizcaya");
-        System.out.println("0\tExit");
+        System.out.println("\t1. Toy example");
+        System.out.println("\t2. Tour of Nueva Vizcaya");
+        System.out.println("\t3. Exit");
     }
 
     static int pickTown(Graph graph, String prompt, String defaultCode) {
@@ -54,7 +54,7 @@ public class Main {
     }
 
     static void showGraph(Graph graph) {
-        System.out.println("\n1. THE GRAPH: " + graph.title);
+        System.out.println("\n\nTHE GRAPH: " + graph.title);
         System.out.println("G = (V, E, w), |V| = " + graph.townCount + ", |E| = " + graph.edges.length + ", roads are two-way, weights in km");
         System.out.println();
         if (graph.townCount == 9) {
@@ -129,7 +129,7 @@ public class Main {
 
     static void toyDemo() {
         Graph toy = Graph.toy();
-        System.out.println("\n4. TOY EXAMPLE (midterm report), source = A");
+        System.out.println("\nTOY EXAMPLE (midterm report), source = A");
         Display.edges(toy);
         System.out.println();
         Display.adjacencyList(toy);
